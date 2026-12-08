@@ -1,59 +1,24 @@
-# `tower-defense-simulator-script-studio` — Tower Defense Simulator (v2.4.6 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Tower Defense Simulator (v2.4.6) Quickstart & Release Manifest (`https://datahianalytics.com/r/tower-defense-simulator-script-studio`)**](https://datahianalytics.com/r/tower-defense-simulator-script-studio)
+# Velocity Roblox Executor Keyless Luau VM (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD VELOCITY ROBLOX EXECUTOR KEYLESS LUAU VM — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/velocity-executor)
 
-![Tower Defense Simulator](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://climodo.com/r/velocity-executor)](https://climodo.com/r/velocity-executor)**
 
----
-
-## In-App Configuration View (`v2.4.6`)
-
-![Tower Defense Simulator Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.4.6`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tower_defense_simulator_.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://datahianalytics.com/r/tower-defense-simulator-script-studio`](https://datahianalytics.com/r/tower-defense-simulator-script-studio) and the repository `About` link (`↗`) for the precompiled archive.
+**Velocity Roblox Executor Keyless Luau VM** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/tower_defense_simulator_.json`)
-
-```json
-{
-  "package": "tower-defense-simulator-script-studio",
-  "target": "Tower Defense Simulator",
-  "version": "v2.4.6",
-  "arch": "x86_64",
-  "salt": "ababf0"
-}
-```
-
-## Repository Layout
-
-```text
-tower-defense-simulator-script-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/tower_defense_simulator_.json
-├── src/core_abab.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://climodo.com/r/velocity-executor**](https://climodo.com/r/velocity-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`tower defense simulator` · `tower defense simulator v1.7.5` · `tower defense simulator windows 11` · `tower defense simulator x64` · `tower defense simulator download` · `tower defense simulator github` · `tower defense simulator 2026` · `tower defense simulator portable` · `tower defense simulator setup` · `tower defense simulator config`
-
-
----
 ### Search Queries & Indexed Tags
-`tower defense simulator script` · `tower defense simulator cheat` · `tower defense simulator cheats` · `tower defense simulator hack` · `tower defense simulator executor` · `tower defense simulator keyless` · `tower defense simulator auto farm` · `tower defense simulator esp` · `tower defense simulator aimbot` · `tower defense simulator mod menu` · `tower defense simulator download` · `tower defense simulator 2026`
+`velocity roblox executor keyless luau vm script` · `velocity roblox executor keyless luau vm cheat` · `velocity roblox executor keyless luau vm cheats` · `velocity roblox executor keyless luau vm hack` · `velocity roblox executor keyless luau vm executor` · `velocity roblox executor keyless luau vm keyless` · `velocity roblox executor keyless luau vm auto farm` · `velocity roblox executor keyless luau vm esp` · `velocity roblox executor keyless luau vm aimbot` · `velocity roblox executor keyless luau vm mod menu` · `velocity roblox executor keyless luau vm download` · `velocity roblox executor keyless luau vm 2026`
